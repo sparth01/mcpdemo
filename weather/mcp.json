@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "temp-converter": {
+      "command": "/opt/anaconda3/bin/python",
+      "args": [
+        "/Users/sparth01/claudecode/weather/temp_converter_mcp_server.py"
+      ]
+    }
+  }
+}
