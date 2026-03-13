@@ -1,11 +1,17 @@
 {
-  "servers": {
+  "mcpServers": {
     "temp-converter": {
-      "type": "stdio",
       "command": "/opt/anaconda3/bin/python",
       "args": [
         "/Users/sparth01/claudecode/weather/temp_converter_mcp_server.py"
       ]
+    },
+    "databricks-genie": {
+      "type": "streamable-http",
+      "url": "https://adb-7405610861989636.16.azuredatabricks.net/api/2.0/mcp/genie/01f110f3f7be1217b71b5ca9cf8749c0",
+      "headers": {
+        "Authorization": "Bearer YOUR_DATABRICKS_TOKEN_HERE"
+      }
     }
   }
 }
